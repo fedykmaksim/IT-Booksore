@@ -44,7 +44,7 @@ export const fetchCategory = createAsyncThunk<
 >('books/fetchCategory', async ({ category, page }, thunkAPI) => {
     try {
         const response = await getCategory(category, page)
-        return { data: response.data, category }
+        return { data: response.data }
     } catch (err: unknown) {
         const knownError = err as RejectedDataType
 
